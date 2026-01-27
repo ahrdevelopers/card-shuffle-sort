@@ -1,0 +1,41 @@
+{
+	"name": "CardShuffleSort-V8-5-0-1",
+	"short_name": "CardShuffleSort-V8-5-0-1",
+	"description": "",
+	"start_url": "index.html",
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#ed6325",
+	"icons": [
+		{
+			"src": "icons/icon-16.png",
+			"sizes": "16x4",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-32.png",
+			"sizes": "32x8",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-64.png",
+			"sizes": "64x17",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-128.png",
+			"sizes": "128x33",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-256.png",
+			"sizes": "256x67",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-512.png",
+			"sizes": "512x133",
+			"type": "image/png"
+		}
+	]
+}
